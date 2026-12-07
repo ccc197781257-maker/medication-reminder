@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  单一 NestedScrollView 包裹全部内容（标题 + 进度卡 + 药品列表）。
+  这是最不会出错的滚动结构：整页一个滚动容器，内容超出屏幕即可上下滑。
+  底部留出足够空间，让最后一条药能完整滚出、不被底栏挡住。
+-->
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="96dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/today_title"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:letterSpacing="-0.02"
+            android:textColor="@color/text_primary"
+            android:shadowColor="#33FFFFFF"
+            android:shadowRadius="3"
+            android:shadowDx="0"
+            android:shadowDy="0" />
+
+        <TextView
+            android:id="@+id/today_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:layout_marginBottom="18dp"
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            android:shadowColor="#33FFFFFF"
+            android:shadowRadius="3"
+            android:shadowDx="0"
+            android:shadowDy="0" />
+
+        <!-- 进度卡：左侧环形完成度 + 右侧文字 -->
+        <LinearLayout
+            android:id="@+id/today_summary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_card"
+            android:elevation="1.5dp"
+            android:outlineAmbientShadowColor="#0F000000"
+            android:outlineSpotShadowColor="#0F000000"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp">
+
+            <com.medreminder.app.RingProgressView
+                android:id="@+id/summary_ring"
+                android:layout_width="66dp"
+                android:layout_height="66dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="18dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/summary_line1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="-0.01"
+                    android:textColor="@color/text_primary" />
+
+                <TextView
+                    android:id="@+id/summary_line2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:textSize="15sp"
+                    android:textColor="@color/text_secondary" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 药品列表：纯容器（无背景），每条药自己是一张独立圆角卡 -->
+        <LinearLayout
+            android:id="@+id/med_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/med_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <!-- 空态提示 -->
+        <TextView
+            android:id="@+id/today_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="60dp"
+            android:paddingBottom="60dp"
+            android:gravity="center"
+            android:textSize="15sp"
+            android:textColor="@color/text_hint"
+            android:visibility="gone" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

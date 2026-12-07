@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13+：额外提供单色层，让系统主题图标能正确取色，
+     避免在「图标跟随壁纸取色」模式下被套底板。 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_app_bg" />
+    <foreground android:drawable="@drawable/ic_app_fg_outline" />
+    <monochrome android:drawable="@drawable/ic_app_fg_mono" />
+</adaptive-icon>

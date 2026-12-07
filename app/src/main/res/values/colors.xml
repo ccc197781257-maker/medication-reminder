@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      配色严格对齐 Apple HIG 语义色（浅色）：
+        systemBlue / systemRed / systemGreen
+        label / secondaryLabel / tertiaryLabel（后两者为带透明度的层叠色）
+        systemBackground / secondarySystemBackground / separator
+    -->
+    <color name="primary">#007AFF</color>
+    <color name="primary_dark">#0062CC</color>
+    <color name="primary_light">#E5F1FF</color>
+    <color name="accent">#007AFF</color>
+
+    <!-- systemGroupedBackground：分组列表的页面底色 -->
+    <color name="bg">#F2F2F7</color>
+    <!-- secondarySystemGroupedBackground：卡片底色 -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface2">#F2F2F7</color>
+
+    <!-- label 系：用户要求灰字看不清，统一加深到接近纯黑。
+         secondary 90%、hint 78%，在透明卡片 + 花壁纸上也足够清楚。 -->
+    <color name="text_primary">#FF000000</color>
+    <color name="text_secondary">#E63C3C43</color>
+    <color name="text_hint">#C73C3C43</color>
+
+    <!-- separator（不透明近似） -->
+    <color name="divider">#C6C6C8</color>
+    <color name="taken_gray">#C7C7CC</color>
+    <color name="danger">#FF3B30</color>
+
+    <!--
+      底栏：两级色阶（严格对齐参照实现的结构）
+        容器 = 半透明材质层（参照为 surfaceContainer @ 0.4）
+        指示器 = 比容器亮/暗一档的叠加（参照为白/黑 @ ~0.16）
+      选中项的图标与文字用 primary，未选中用 text_primary。
+    -->
+    <!-- 容器不上色：纯透明玻璃，只有折射 + 边缘高光 + 投影在起作用 -->
+    <color name="nav_container">#1AFFFFFF</color>
+    <!-- 指示器是「选中标记」，不是容器底色。
+         参照用的 10% 白/黑是在它自己的浅色界面上测的；我们的底栏背后
+         常常是深色壁纸，10% 会完全看不见，所以提到 14%/24%。 -->
+    <color name="nav_indicator">#0A000000</color>
+
+    <!-- 今日完成度进度条的底槽 -->
+    <color name="progress_track">#E5E5EA</color>
+    <!-- 全部完成时的强调色（iOS systemGreen） -->
+    <color name="success">#34C759</color>
+
+    <!-- 应用图标底色（黑白极简：近黑） -->
+    <color name="app_icon_bg">#111111</color>
+</resources>

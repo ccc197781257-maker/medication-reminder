@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/settings"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:letterSpacing="-0.02"
+        android:textColor="@color/text_primary"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="0dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="0dp">
+
+            <!-- ======== 用药管理 ======== -->
+            <LinearLayout style="@style/SettingCard">
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_add">
+                    <TextView style="@style/SettingLabel" android:text="@string/add_med" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_delete">
+                    <TextView style="@style/SettingLabel" android:text="删除用药" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_delete" android:text="" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ======== 提醒设置 ======== -->
+            <TextView style="@style/SectionTitle" android:text="@string/sec_reminder" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_snooze">
+                    <TextView style="@style/SettingLabel" android:text="@string/snooze_interval" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_snooze" android:text="10 分钟" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_repeat">
+                    <TextView style="@style/SettingLabel" android:text="@string/repeat_interval" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_repeat" android:text="10 分钟" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_escalate">
+                    <TextView style="@style/SettingLabel" android:text="超时升级全屏闹钟" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_escalate" android:text="10 分钟" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_alarmsound">
+                    <TextView style="@style/SettingLabel" android:text="全屏响铃音" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_alarmsound" android:text="系统默认" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow">
+                    <TextView style="@style/SettingLabel" android:text="特殊日期前夜提醒" />
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/sw_special_reminder"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_special_time">
+                    <TextView style="@style/SettingLabel" android:text="前夜提醒时间" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_special_time" android:text="21:00" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ======== 外观 ======== -->
+            <TextView style="@style/SectionTitle" android:text="@string/sec_appearance" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_theme">
+                    <TextView style="@style/SettingLabel" android:text="@string/theme_mode" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_theme" android:text="@string/theme_system" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_wallpaper">
+                    <TextView style="@style/SettingLabel" android:text="应用壁纸" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_wallpaper" android:text="默认" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_icon">
+                    <TextView style="@style/SettingLabel" android:text="@string/app_icon" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_icon" android:text="蓝色" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_scheduleview">
+                    <TextView style="@style/SettingLabel" android:text="安排页视图" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_scheduleview" android:text="周历" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_special">
+                    <TextView style="@style/SettingLabel" android:text="特殊标记星期" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_special" android:text="周三、周六" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_thirdtab">
+                    <TextView style="@style/SettingLabel" android:text="第三个标签页" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_thirdtab" android:text="历史" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow">
+                    <TextView style="@style/SettingLabel" android:text="首页显示药片图标" />
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/sw_show_med_icon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow">
+                    <TextView style="@style/SettingLabel" android:text="@string/immersive" />
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/sw_immersive"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ======== 底部导航栏 ======== -->
+            <TextView style="@style/SectionTitle" android:text="@string/sec_nav" />
+
+            <LinearLayout style="@style/SettingCard">
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_navstyle">
+                    <TextView style="@style/SettingLabel" android:text="@string/nav_style" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_navstyle" android:text="@string/nav_style_blur" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_navshape">
+                    <TextView style="@style/SettingLabel" android:text="选中底色形状" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_navshape" android:text="方形" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow">
+                    <TextView style="@style/SettingLabel" android:text="显示「今日」" />
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_today" style="@style/SettingSwitch" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow">
+                    <TextView style="@style/SettingLabel" android:text="显示「安排」" />
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_schedule" style="@style/SettingSwitch" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow">
+                    <TextView style="@style/SettingLabel" android:text="显示「历史」" />
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_history" style="@style/SettingSwitch" />
+                </LinearLayout>
+
+                <View style="@style/SettingDivider" android:tag="setting_divider" />
+
+                <LinearLayout style="@style/SettingRow">
+                    <TextView style="@style/SettingLabel" android:text="显示「设置」" />
+                    <androidx.appcompat.widget.SwitchCompat android:id="@+id/sw_settings" style="@style/SettingSwitch" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ======== 关于 ======== -->
+            <TextView style="@style/SectionTitle" android:text="@string/sec_about" />
+
+            <LinearLayout style="@style/SettingCard">
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_version">
+                    <TextView style="@style/SettingLabel" android:text="版本" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_version" android:text="1.8.0" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+                <LinearLayout style="@style/SettingRow" android:id="@+id/row_changelog">
+                    <TextView style="@style/SettingLabel" android:text="更新日志" />
+                    <TextView style="@style/SettingValue" android:id="@+id/val_changelog" android:text="" />
+                    <ImageView style="@style/SettingArrow" />
+                </LinearLayout>
+                <LinearLayout style="@style/SettingRow">
+                    <TextView style="@style/SettingLabel" android:text="数据存储" />
+                    <TextView style="@style/SettingValue" android:text="仅本机 · 不联网" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

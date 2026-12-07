@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 药片图标（深色）：深灰底盘 + 白色圆片 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="44dp" android:height="44dp"
+    android:viewportWidth="44" android:viewportHeight="44">
+    <path android:pathData="M22,3a19,19 0 0 1 19,19a19,19 0 0 1 -19,19a19,19 0 0 1 -19,-19a19,19 0 0 1 19,-19z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="16" android:centerY="14" android:gradientRadius="30">
+                <item android:offset="0" android:color="#48484C" />
+                <item android:offset="1" android:color="#26262A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M22,9.5a12.5,12.5 0 0 1 12.5,12.5a12.5,12.5 0 0 1 -12.5,12.5a12.5,12.5 0 0 1 -12.5,-12.5a12.5,12.5 0 0 1 12.5,-12.5z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="14" android:startY="11" android:endX="30" android:endY="33">
+                <item android:offset="0" android:color="#FFFFFF" />
+                <item android:offset="1" android:color="#D9D9DE" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:strokeColor="#6E6E74" android:strokeWidth="1.2"
+        android:pathData="M22,9.5a12.5,12.5 0 0 1 12.5,12.5a12.5,12.5 0 0 1 -12.5,12.5a12.5,12.5 0 0 1 -12.5,-12.5a12.5,12.5 0 0 1 12.5,-12.5z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"
+        android:pathData="M22,13.5a8.5,8.5 0 0 1 6.9,3.6a10.5,10.5 0 0 0 -13.8,0a8.5,8.5 0 0 1 6.9,-3.6z" />
+</vector>

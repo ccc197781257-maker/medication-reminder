@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Medication" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/surface</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="colorOnPrimaryContainer">@color/primary_dark</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <!-- 卡片填充：浅色/深色也透明（用户要求去白底/黑底，与壁纸模式一致） -->
+        <item name="cardSurface">#00000000</item>
+        <!-- 分隔线：默认正常（iOS 分组卡片横线） -->
+        <item name="dividerColor">@color/divider</item>
+        <!-- 二级弹窗背景跟随日夜（深色下发黑） -->
+        <item name="alertDialogTheme">@style/MedAlertDialog</item>
+    </style>
+
+    <!-- 壁纸模式：卡片改为半透明，让背景壁纸清晰可见 -->
+    <style name="Theme.Medication.Wallpaper" parent="Theme.Medication">
+        <!-- 壁纸模式：卡片完全透明（去白底），壁纸最大程度透出。
+             可读性靠：① 壁纸遮罩（12%）② 文字用带 alpha 的 label 色，与任何背景自动协调。
+             这是用户要的「把白色底去掉」。 -->
+        <item name="cardSurface">#00FFFFFF</item>
+        <!-- 壁纸模式：分隔线透明（不画横线，保持壁纸干净） -->
+        <item name="dividerColor">#00000000</item>
+        <!-- 壁纸模式：弹窗用浅色，深色主题的 #1C1C1E 在壁纸上是一块黑，很难看 -->
+        <item name="alertDialogTheme">@style/MedAlertDialog.Wallpaper</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+
+    <!-- 壁纸模式专用弹窗：浅底深字，不管系统深浅色都用这一套 -->
+    <style name="MedAlertDialog.Wallpaper" parent="Theme.Material3.Light.Dialog.Alert">
+        <item name="android:colorBackground">#F7F7FA</item>
+        <item name="android:windowBackground">#F7F7FA</item>
+        <item name="shapeAppearanceOverlay">@style/DialogShape</item>
+    </style>
+
+    <style name="MedAlertDialog" parent="Theme.Material3.DayNight.Dialog.Alert">
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="shapeAppearanceOverlay">@style/DialogShape</item>
+    </style>
+
+    <!-- 弹窗圆角：统一 26dp，别再出现直角 -->
+    <style name="DialogShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">26dp</item>
+    </style>
+
+    <style name="CardShadow" parent="">
+        <item name="android:elevation">4dp</item>
+        <item name="android:translationZ">2dp</item>
+    </style>
+</resources>

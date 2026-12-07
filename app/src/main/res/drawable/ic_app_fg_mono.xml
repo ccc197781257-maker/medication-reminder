@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用图标前景（单色层，Android 13+ 主题图标用）：两半实心胶囊，中间留缝。
+     单色模式只取 alpha，细描边会糊成一片，所以用实心块。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- 左半 -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M46,45 h6.9 v18 h-6.9 a9,9 0 0 1 0,-18 z" />
+    <!-- 右半 -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M55.1,45 h6.9 a9,9 0 0 1 0,18 h-6.9 z" />
+</vector>

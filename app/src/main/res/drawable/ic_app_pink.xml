@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用图标（黑白极简）：黑底 + 白色胶囊 + 白色中线 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#111111"
+        android:pathData="M28,4h52a24,24 0 0 1 24,24v52a24,24 0 0 1 -24,24h-52a24,24 0 0 1 -24,-24v-52a24,24 0 0 1 24,-24z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2.4"
+        android:fillColor="#00000000"
+        android:pathData="M38,40 h32 a14,14 0 0 1 0,28 h-32 a14,14 0 0 1 0,-28 z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2.4"
+        android:pathData="M54,40 V68" />
+</vector>

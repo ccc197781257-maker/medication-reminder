@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 启动图标：标准自适应图标（深黑渐变底 + 白胶囊）。
+     用自适应图标是为了让桌面自己蒙版，不再套白色底板。 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_app_bg" />
+    <foreground android:drawable="@drawable/ic_app_fg_outline" />
+</adaptive-icon>

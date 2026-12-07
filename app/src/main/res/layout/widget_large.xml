@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wl_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_widget"
+    android:padding="16dp">
+
+    <!-- 头部：标题 + 日期 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/today_title"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.02"
+            android:textColor="@color/text_primary" />
+
+        <TextView
+            android:id="@+id/wl_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textColor="@color/text_hint" />
+    </LinearLayout>
+
+    <!-- 4 行药：时间(等宽加粗) + 药名 -->
+    <LinearLayout android:id="@+id/wl_row1"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginTop="12dp">
+        <TextView android:id="@+id/wl_time1"
+            android:layout_width="46dp" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textStyle="bold"
+            android:textColor="@color/text_secondary"
+            android:fontFeatureSettings="tnum" android:includeFontPadding="false" />
+        <TextView android:id="@+id/wl_name1"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:textSize="13sp" android:textColor="@color/text_primary"
+            android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/wl_row2"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginTop="8dp">
+        <TextView android:id="@+id/wl_time2"
+            android:layout_width="46dp" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textStyle="bold"
+            android:textColor="@color/text_secondary"
+            android:fontFeatureSettings="tnum" android:includeFontPadding="false" />
+        <TextView android:id="@+id/wl_name2"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:textSize="13sp" android:textColor="@color/text_primary"
+            android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/wl_row3"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginTop="8dp">
+        <TextView android:id="@+id/wl_time3"
+            android:layout_width="46dp" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textStyle="bold"
+            android:textColor="@color/text_secondary"
+            android:fontFeatureSettings="tnum" android:includeFontPadding="false" />
+        <TextView android:id="@+id/wl_name3"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:textSize="13sp" android:textColor="@color/text_primary"
+            android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/wl_row4"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginTop="8dp">
+        <TextView android:id="@+id/wl_time4"
+            android:layout_width="46dp" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textStyle="bold"
+            android:textColor="@color/text_secondary"
+            android:fontFeatureSettings="tnum" android:includeFontPadding="false" />
+        <TextView android:id="@+id/wl_name4"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:textSize="13sp" android:textColor="@color/text_primary"
+            android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+
+    <!-- 底部进度：右对齐「已完成 X / Y」 -->
+    <LinearLayout android:id="@+id/wl_progress_row"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="end"
+        android:layout_marginTop="10dp">
+        <TextView android:id="@+id/wl_progress"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="11sp" android:textColor="@color/text_hint"
+            android:letterSpacing="0.03" />
+    </LinearLayout>
+
+    <!-- 全部完成态：绿色大勾 + 鼓励语 -->
+    <LinearLayout android:id="@+id/wl_done"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:layout_marginTop="14dp"
+        android:visibility="gone">
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="✓" android:textSize="30sp" android:textStyle="bold"
+            android:textColor="@color/success" />
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="今日已全部完成" android:textSize="14sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" />
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="做得很好，继续保持" android:textSize="11sp"
+            android:textColor="@color/text_hint" />
+    </LinearLayout>
+
+    <!-- 空态 -->
+    <TextView
+        android:id="@+id/wl_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="今天没有需要服用的药"
+        android:textSize="12sp"
+        android:textColor="@color/text_hint"
+        android:visibility="gone" />
+</LinearLayout>

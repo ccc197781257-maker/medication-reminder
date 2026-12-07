@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">服药提醒</string>
+    <string name="widget_small">服药提醒 · 小</string>
+    <string name="widget_large">服药提醒 · 大</string>
+    <string name="widget_large_clear">服药提醒 · 透明</string>
+
+    <string name="today_title">今日用药</string>
+    <string name="today_progress">今日进度</string>
+    <string name="add_med">添加用药</string>
+    <string name="edit_med">编辑用药</string>
+    <string name="no_med_today">今天没有需要服用的药</string>
+    <string name="schedule">安排</string>
+    <string name="history">历史</string>
+    <string name="settings">设置</string>
+
+    <string name="med_name">药品名称</string>
+    <string name="dosage">剂量</string>
+    <string name="time">服药时间</string>
+    <string name="repeat">重复方式</string>
+    <string name="repeat_daily">每天</string>
+    <string name="repeat_weekdays">自定义星期几</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="cancel">取消</string>
+
+    <string name="taken">已服用</string>
+    <string name="snooze">稍后提醒</string>
+    <string name="skip">跳过</string>
+
+    <!-- 设置项 -->
+    <string name="sec_reminder">提醒设置</string>
+    <string name="sec_appearance">外观</string>
+    <string name="sec_nav">底部导航栏</string>
+    <string name="sec_about">关于</string>
+
+    <string name="snooze_interval">稍后提醒间隔</string>
+    <string name="repeat_interval">重复提醒间隔</string>
+    <string name="nav_style">导航栏样式</string>
+    <string name="nav_style_none">无背景</string>
+    <string name="nav_style_solid">纯色</string>
+    <string name="nav_style_glass">玻璃（模拟）</string>
+    <string name="nav_style_blur">玻璃（模糊）</string>
+    <string name="theme_mode">主题模式</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="app_icon">应用图标</string>
+    <string name="app_icon_hint">更换后需要重启桌面生效</string>
+    <string name="immersive">沉浸式状态栏</string>
+
+    <string name="week_mon">周一</string>
+    <string name="week_tue">周二</string>
+    <string name="week_wed">周三</string>
+    <string name="week_thu">周四</string>
+    <string name="week_fri">周五</string>
+    <string name="week_sat">周六</string>
+    <string name="week_sun">周日</string>
+
+    <string name="notification_title">服药提醒</string>
+    <string name="notification_taken">已服用</string>
+    <string name="notification_snooze">稍后提醒</string>
+
+    <string name="history_empty">还没有服药记录</string>
+    <string name="schedule_empty">未来几天没有安排</string>
+
+    <string name="minutes_suffix">分钟</string>
+    <string name="about_text">服药提醒 v1.4.0\n纯本地存储 · 不联网</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  页面底色：纯中性垂直渐变（Apple systemGroupedBackground）。
+  全程 R=G=B 的纯中性灰，不带暖色偏色（之前的 #F7F7FA/#E8E8EF 泛黄）。
+  与纯白卡片拉开一档明度差，卡片才能「浮起来」。
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="#F2F2F7"
+        android:centerColor="#EFEFF4"
+        android:endColor="#ECECF1" />
+</shape>

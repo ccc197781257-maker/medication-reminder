@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 胶囊图标（深色）：深灰底盘 + 黑/白两色胶囊 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="44dp" android:height="44dp"
+    android:viewportWidth="44" android:viewportHeight="44">
+    <path android:pathData="M22,3a19,19 0 0 1 19,19a19,19 0 0 1 -19,19a19,19 0 0 1 -19,-19a19,19 0 0 1 19,-19z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="16" android:centerY="14" android:gradientRadius="30">
+                <item android:offset="0" android:color="#48484C" />
+                <item android:offset="1" android:color="#26262A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#F2F2F7"
+        android:pathData="M15,14.5h7v15h-7a7.5,7.5 0 0 1 0,-15z" />
+    <path android:fillColor="#000000"
+        android:pathData="M22,14.5h7a7.5,7.5 0 0 1 0,15h-7z" />
+    <path android:strokeColor="#8E8E93" android:strokeWidth="1.2"
+        android:pathData="M15,14.5h14a7.5,7.5 0 0 1 0,15H15a7.5,7.5 0 0 1 0,-15z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"
+        android:pathData="M15,16.6h7v1.8h-7a4.6,4.6 0 0 0 -2.6,0.8a5.6,5.6 0 0 1 2.6,-2.6z" />
+</vector>

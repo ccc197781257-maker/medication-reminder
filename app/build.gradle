@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.medreminder.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.medreminder.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 98
+        versionName "3.7.2"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.fragment:fragment:1.6.2'
+    implementation 'androidx.viewpager2:viewpager2:1.0.0'
+
+    // 液态玻璃不再依赖第三方库：着色器（折射/色散/边缘光照）已移植为
+    // 自绘的 LiquidGlassNavView（AGSL 源自 HyperIsland / compose-miuix-ui，MIT / Apache-2.0）。
+    // 好处：完全掌控性能（不做每帧整屏重采样）、补齐了库缺失的边缘光照，
+    // 且 APK 体积更小。
+}

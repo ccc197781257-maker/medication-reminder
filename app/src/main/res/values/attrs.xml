@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      卡片填充色，由主题提供。
+      普通主题 = 不透明表面色；壁纸模式主题 = 半透明，让背景壁纸透出来。
+      卡片类 drawable 统一引用该属性，避免在代码里逐个替换背景。
+    -->
+    <attr name="cardSurface" format="color" />
+
+    <!--
+      分组列表的分隔线颜色，由主题提供。
+      普通（浅色/深色）主题 = 正常分隔线色（iOS 分组卡片的横线）；
+      壁纸模式主题 = 透明（不画横线，保持壁纸干净）。
+      这样「横线」只对浅色/深色生效，壁纸状态不被改动。
+    -->
+    <attr name="dividerColor" format="color" />
+</resources>

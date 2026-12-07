@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.medreminder.app.GlassFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/glass_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:background="@color/bg">
+
+    <!--
+      背景层：壁纸 + 遮罩 + 页面内容。
+      液态玻璃的采样位图由 MainActivity 从这一层生成，
+      因此壁纸必须挂在这一层上。
+    -->
+    <FrameLayout
+        android:id="@+id/backdrop_layer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <View
+            android:id="@+id/wallpaper_scrim"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_wallpaper_scrim"
+            android:visibility="gone" />
+
+        <FrameLayout
+            android:id="@+id/fragment_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <!--
+      液态玻璃底栏容器（自绘玻璃 + 承载图标层）。
+      尺寸严格对齐参照实现：高 64dp、外层内边距 4dp、
+      宽度按内容自适应（每项 76dp）并水平居中，因此两侧自然留出边距。
+    -->
+    <com.medreminder.app.LiquidGlassNavView
+        android:id="@+id/liquid_nav_glass"
+        android:layout_width="wrap_content"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:padding="4dp">
+
+        <!-- 内容行：高 56dp（64 - 4×2），左右再留 4dp -->
+        <LinearLayout
+            android:id="@+id/bottom_nav"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp">
+
+            <LinearLayout
+                android:id="@+id/nav_today"
+                android:layout_width="76dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@null">
+
+                <ImageView
+                    android:id="@+id/nav_today_icon"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_tab_today"
+                    android:contentDescription="@null" />
+
+                <TextView
+                    android:id="@+id/nav_today_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="今日"
+                    android:textSize="10sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:lineHeight="14sp"
+                    android:maxLines="1"
+                    android:textColor="@color/text_primary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/nav_schedule"
+                android:layout_width="76dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@null">
+
+                <ImageView
+                    android:id="@+id/nav_schedule_icon"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_tab_schedule"
+                    android:contentDescription="@null" />
+
+                <TextView
+                    android:id="@+id/nav_schedule_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="安排"
+                    android:textSize="10sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:lineHeight="14sp"
+                    android:maxLines="1"
+                    android:textColor="@color/text_primary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/nav_history"
+                android:layout_width="76dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@null">
+
+                <ImageView
+                    android:id="@+id/nav_history_icon"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_tab_history"
+                    android:contentDescription="@null" />
+
+                <TextView
+                    android:id="@+id/nav_history_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="历史"
+                    android:textSize="10sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:lineHeight="14sp"
+                    android:maxLines="1"
+                    android:textColor="@color/text_primary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/nav_settings"
+                android:layout_width="76dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@null">
+
+                <ImageView
+                    android:id="@+id/nav_settings_icon"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:src="@drawable/ic_tab_settings"
+                    android:contentDescription="@null" />
+
+                <TextView
+                    android:id="@+id/nav_settings_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="设置"
+                    android:textSize="10sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:lineHeight="14sp"
+                    android:maxLines="1"
+                    android:textColor="@color/text_primary" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.medreminder.app.LiquidGlassNavView>
+</com.medreminder.app.GlassFrameLayout>

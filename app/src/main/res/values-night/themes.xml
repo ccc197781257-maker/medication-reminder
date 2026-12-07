@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色下的壁纸模式：卡片完全透明，壁纸透出，可读性靠文字色 -->
+    <style name="Theme.Medication.Wallpaper" parent="Theme.Medication">
+        <item name="cardSurface">#001C1F26</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>

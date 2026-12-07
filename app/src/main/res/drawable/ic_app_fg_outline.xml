@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用图标前景：横放胶囊（34×18，比上一版更修长，不那么像椭圆），
+     带渐变体积 + 上沿高光 + 中缝。
+     绘制顺序：胶囊渐变 → 上沿高光 → 中缝（最后画，把高光切断，才像真的两半拼接） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+
+    <!-- 胶囊主体：左上偏白，右下略灰，做出圆润的体积 -->
+    <path android:pathData="M46,45 h16 a9,9 0 0 1 0,18 h-16 a9,9 0 0 1 0,-18 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="40"
+                android:startY="46"
+                android:endX="68"
+                android:endY="63">
+                <item android:offset="0" android:color="#FFFFFFFF" />
+                <item android:offset="0.5" android:color="#FFF4F4F7" />
+                <item android:offset="1" android:color="#FFC9C9D1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 上沿细高光 -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.1"
+        android:strokeLineCap="round" android:strokeAlpha="0.85"
+        android:pathData="M42,47.6 h24" />
+
+    <!-- 中缝：用深色把胶囊切成两半 -->
+    <path android:fillColor="#FF141418"
+        android:pathData="M52.9,44 h2.2 v20 h-2.2 z" />
+
+    <!-- 极淡外描边，让胶囊从深色底上浮起来 -->
+    <path android:strokeColor="#26FFFFFF" android:strokeWidth="0.8"
+        android:fillColor="#00000000"
+        android:pathData="M46,45 h16 a9,9 0 0 1 0,18 h-16 a9,9 0 0 1 0,-18 z" />
+</vector>

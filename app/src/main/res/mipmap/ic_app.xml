@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 7.x 回退图标（不支持自适应图标）：深黑底 + 白胶囊，与新图标同款 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- 深黑渐变底 -->
+    <path android:pathData="M28,4h52a24,24 0 0 1 24,24v52a24,24 0 0 1 -24,24h-52a24,24 0 0 1 -24,-24v-52a24,24 0 0 1 24,-24z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="30"
+                android:startY="8"
+                android:endX="78"
+                android:endY="100">
+                <item android:offset="0" android:color="#FF26262B" />
+                <item android:offset="0.6" android:color="#FF141417" />
+                <item android:offset="1" android:color="#FF08080A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- 胶囊主体 -->
+    <path android:pathData="M46,45 h16 a9,9 0 0 1 0,18 h-16 a9,9 0 0 1 0,-18 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="40"
+                android:startY="46"
+                android:endX="68"
+                android:endY="63">
+                <item android:offset="0" android:color="#FFFFFFFF" />
+                <item android:offset="0.5" android:color="#FFF4F4F7" />
+                <item android:offset="1" android:color="#FFC9C9D1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- 上沿高光 -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.1"
+        android:strokeLineCap="round" android:strokeAlpha="0.85"
+        android:pathData="M42,47.6 h24" />
+    <!-- 中缝 -->
+    <path android:fillColor="#FF141418"
+        android:pathData="M52.9,44 h2.2 v20 h-2.2 z" />
+</vector>
